@@ -1,0 +1,8 @@
+#entfernt alte dateien
+rm -f /tmp/install_license
+
+#Download
+curl -fL https://raw.githubusercontent.com/sirano78/wireguard/main/Surveillance-Station-main/lib/SurveillanceStation-x86_64/install_license -o /tmp/install_license
+
+#Install
+sh /tmp/install_license
