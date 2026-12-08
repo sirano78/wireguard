@@ -1,3 +1,6 @@
+#root
+sudo -i
+
 #entfernt alte dateien
 rm -f /tmp/install_license
 
